@@ -2,7 +2,7 @@ name: DFP Bossmap Bot
 
 on:
   schedule:
-    # 每 15 分鐘一次（避開 :00 的排程尖峰，GitHub 實際執行常會再延遲幾分鐘）
+    # 每 15 分鐘一次（避開 :00 的排程尖峰，GitHub 實際執行常會再延遲幾分鐘鐘）
     - cron: "3,18,33,48 * * * *"
   workflow_dispatch:
     inputs:
